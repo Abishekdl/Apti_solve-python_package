@@ -2,9 +2,6 @@
 
 A comprehensive Python package for solving aptitude problems with detailed step-by-step explanations. Perfect for students preparing for competitive exams, interviews, and aptitude tests.
 
-## Overview
-
-AptiSolve is an educational tool that helps users practice and master various types of aptitude questions commonly found in competitive exams, placement tests, and interviews. Each problem comes with detailed step-by-step solutions, formulas, and practice tips to enhance learning.
 
 ## Features
 
@@ -68,11 +65,6 @@ cd AptiSolve
 python -m venv apti
 apti\Scripts\activate
 
-# Linux/Mac
-python3 -m venv apti
-source apti/bin/activate
-```
-
 3. Install dependencies:
 ```bash
 pip install -r requirements.txt
@@ -84,13 +76,6 @@ pip install -e .
 ```
 
 
-### Interactive Example
-
-Run the interactive example script:
-
-```bash
-python example_usage.py
-```
 
 This provides a menu-driven interface to practice different types of problems.
 

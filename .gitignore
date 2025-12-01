@@ -160,7 +160,7 @@ test_output/
 temp/
 tmp/
 tests/
-example_usage.py
+
 run_all_tests.py
 setup.py
 test_init.py
