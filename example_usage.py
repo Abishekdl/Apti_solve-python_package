@@ -1,4 +1,4 @@
-from numerical_aptitude import percentages, simple_interest, compound_interest
+from aptisolve.numerical_aptitude import percentages, simple_interest, compound_interest
 
 def get_float_input(prompt):
     while True:

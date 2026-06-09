@@ -20,14 +20,14 @@ def main():
     choice = input("\nEnter your choice (1-5): ")
     
     if choice == '1':
-        from numerical_aptitude import number_system
+        from aptisolve.numerical_aptitude import number_system
         print("\n=== Number System Examples ===")
         result = number_system.find_lcm_hcf(24, 36)
         print(f"LCM: {result['lcm']}, HCF: {result['hcf']}\nSteps:")
         print('\n'.join(result['steps']))
     
     elif choice == '2':
-        from logical_reasoning import analogy
+        from aptisolve.logical_reasoning import analogy
         print("\n=== Logical Reasoning Demo ===")
         
         # Define the analogy question
@@ -49,7 +49,7 @@ def main():
         print(f"\nKey Insight: {result.get('explanation', '')}")
         
     elif choice == '4':
-        from verbalapt import grammar_vocabulary
+        from aptisolve.verbalapt import grammar_vocabulary
         print("\n=== Grammar Analysis ===")
         result = grammar_vocabulary.check_sentence("She go to school every day.")
         
@@ -61,7 +61,7 @@ def main():
         print('\n'.join(result['steps']))
     
     elif choice == '3':
-        from data_interpretation import charts, tables, graphs
+        from aptisolve.data_interpretation import charts, tables, graphs
         print("\n=== Data Interpretation Examples ===")
         
         # Complex regional growth analysis table
@@ -85,17 +85,17 @@ def main():
         print(f"Key Tip: {result['practice_tip']}")
         
     elif choice == '4':
-        from verbalapt import grammar_vocabulary
+        from aptisolve.verbalapt import grammar_vocabulary
         print("\n=== Verbal Aptitude Examples ===")
         result = grammar_vocabulary.check_sentence("She go to school every day.")
         print(f"Grammar Check: {result['corrected_sentence']}")
     
     elif choice == '5':
         print("\nRunning all examples...")
-        from numerical_aptitude import number_system
-        from logical_reasoning import analogy
-        from data_interpretation import charts, tables, graphs
-        from verbalapt import grammar_vocabulary
+        from aptisolve.numerical_aptitude import number_system
+        from aptisolve.logical_reasoning import analogy
+        from aptisolve.data_interpretation import charts, tables, graphs
+        from aptisolve.verbalapt import grammar_vocabulary
         
         print("\n=== Number System ===")
         result = number_system.find_lcm_hcf(18, 24)

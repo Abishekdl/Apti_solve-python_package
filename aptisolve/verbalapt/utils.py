@@ -3,6 +3,11 @@ import json
 import os
 from difflib import SequenceMatcher
 
+# Data files ship inside the package, so resolve paths relative to this module
+# rather than the current working directory. This keeps loading reliable no
+# matter where the package is installed or run from.
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
+
 def calculate_word_similarity(word1: str, word2: str) -> float:
     """
     Calculate the similarity between two words using sequence matching
@@ -14,7 +19,7 @@ def calculate_word_similarity(word1: str, word2: str) -> float:
 
 def load_questions(category: str) -> List[Dict]:
     """Load questions from a JSON file"""
-    file_path = os.path.join('data', f'{category}_questions.json')
+    file_path = os.path.join(DATA_DIR, f'{category}_questions.json')
     try:
         if os.path.exists(file_path):
             with open(file_path, 'r') as f:
@@ -25,8 +30,8 @@ def load_questions(category: str) -> List[Dict]:
 
 def save_questions(category: str, questions: List[Dict]) -> None:
     """Save questions to a JSON file"""
-    os.makedirs('data', exist_ok=True)
-    file_path = os.path.join('data', f'{category}_questions.json')
+    os.makedirs(DATA_DIR, exist_ok=True)
+    file_path = os.path.join(DATA_DIR, f'{category}_questions.json')
     try:
         with open(file_path, 'w') as f:
             json.dump(questions, f, indent=4)

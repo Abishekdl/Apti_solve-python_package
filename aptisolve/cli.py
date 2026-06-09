@@ -1,27 +1,27 @@
 import click
-from numerical_aptitude import (
-    percentages, 
-    simple_interest, 
-    compound_interest, 
+from .numerical_aptitude import (
+    percentages,
+    simple_interest,
+    compound_interest,
     profit_loss,
     number_system,
     permutations_combinations,
     probability
 )
-from verbalapt import (
-    reading_comprehension, 
+from .verbalapt import (
+    reading_comprehension,
     sentence_completion,
     grammar_vocabulary,
     one_word_substitution,
     para_jumbles
 )
-from logical_reasoning import (
+from .logical_reasoning import (
     blood_relations,
     number_series,
     direction_sense,
     coding_decoding
 )
-from data_interpretation import (
+from .data_interpretation import (
     tables,
     graphs,
     charts
