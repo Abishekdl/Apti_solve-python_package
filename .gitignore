@@ -165,3 +165,5 @@ run_all_tests.py
 setup.py
 test_init.py
 test_integration.py
+
+.claude
